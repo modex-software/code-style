@@ -1,0 +1,44 @@
+{
+    "name": "modex/code-style",
+    "description": "Code style and static analysis tools rulesets collection",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/modex-software/code-style",
+    "authors": [
+        {
+            "name": "Vgrish",
+            "email": "vgrish@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "php-cs-fixer/shim": "^3.64"
+    },
+    "require-dev": {
+        "rector/rector": "^2.3",
+        "vimeo/psalm": "^6 || ^7",
+        "testo/testo": "^0.10.55"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modex\\CodeStyle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modex\\CodeStyle\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "cs:diff": "php-cs-fixer fix --dry-run -v --diff",
+        "cs:fix": "php-cs-fixer fix -v",
+        "psalm": "psalm",
+        "psalm:baseline": "psalm --set-baseline=psalm-baseline.xml",
+        "psalm:ci": "psalm --output-format=github --shepherd --show-info=false --stats --threads=4",
+        "rector": "rector process --clear-cache",
+        "rector:dry": "rector process --clear-cache --dry-run",
+        "test": "testo",
+        "test:unit": "testo --suite=Unit",
+        "test:acceptance": "testo --suite=Acceptance"
+    }
+}
