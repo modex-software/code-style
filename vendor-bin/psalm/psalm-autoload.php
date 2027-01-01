@@ -16,7 +16,7 @@ $target = $root . '/runtime/php-cs-fixer/' . \md5_file($pharFile);
 if (!\is_dir($target . '/src')) {
     $phar = new \Phar($pharFile);
 
-    $prefix = $phar->getPath() . 'psalm-autoload.php/';
+    $prefix = 'phar://' . $phar->getPath() . '/';
 
     var_dump([
         'phar_path' => $phar->getPath(),
@@ -35,7 +35,8 @@ if (!\is_dir($target . '/src')) {
 
     $files = [];
     foreach (new \RecursiveIteratorIterator($phar) as $file) {
-        $path = \substr($file->getPathname(), \strlen('phar://' . $prefix));
+        $path = \substr($file->getPathname(), \strlen($prefix));
+
         \str_starts_with($path, 'src/') and $files[] = $path;
     }
 
