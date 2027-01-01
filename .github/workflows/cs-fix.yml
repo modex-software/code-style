@@ -1,0 +1,21 @@
+---
+
+on:  # yamllint disable-line rule:truthy
+  push:
+    branches:
+      - '**'
+
+name: Fix Code Style
+
+permissions:
+  contents: write
+
+jobs:
+  cs-fix:
+    uses: modex/gh-actions/.github/workflows/cs-fix.yml@master
+    with:
+      # The package minimum: PHP CS Fixer warns when it runs on a newer PHP than the project supports
+      php: >-
+        ['8.2']
+      # PHP CS Fixer comes from the package itself (php-cs-fixer/shim), so the root install is enough
+      command: composer cs:fix

@@ -1,7 +1,7 @@
-.idea
-.composer.lock
-/vendor/
-/tests/
+/.*/
+!/.github/
 /runtime/
-/tmp/
-
+/vendor/
+/.env
+*.log
+/composer.lock
