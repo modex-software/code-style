@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e45f0008846c80a33b70bb5301b0fad",
+    "content-hash": "a340ec27f2eea72684fa440a41001823",
     "packages": [
         {
             "name": "php-cs-fixer/shim",
@@ -2618,7 +2618,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.2"
+        "php": ">=8.3"
     },
     "platform-dev": {},
     "plugin-api-version": "2.6.0"

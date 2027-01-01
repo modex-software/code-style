@@ -16,6 +16,6 @@ jobs:
     with:
       # The package minimum: PHP CS Fixer warns when it runs on a newer PHP than the project supports
       php: >-
-        ['8.2']
+        ['8.3']
       # PHP CS Fixer comes from the package itself (php-cs-fixer/shim), so the root install is enough
       command: composer cs:fix
