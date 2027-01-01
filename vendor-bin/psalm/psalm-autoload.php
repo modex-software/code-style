@@ -15,24 +15,7 @@ $target = $root . '/runtime/php-cs-fixer/' . \md5_file($pharFile);
 
 if (!\is_dir($target . '/src')) {
     $phar = new \Phar($pharFile);
-
     $prefix = 'phar://' . $phar->getPath() . '/';
-
-    var_dump([
-        'phar_path' => $phar->getPath(),
-        'phar_stub' => $phar->getStub(),
-        'phar_prefix' => $prefix,
-        'target' => $target,
-        'src_exists' => is_dir($target . '/src'),
-        'src_files' => is_dir($target . '/src')
-            ? count(iterator_to_array(
-                new RecursiveIteratorIterator(
-                    new RecursiveDirectoryIterator($target . '/src')
-                )
-            ))
-            : 0,
-    ]);
-
     $files = [];
     foreach (new \RecursiveIteratorIterator($phar) as $file) {
         $path = \substr($file->getPathname(), \strlen($prefix));
