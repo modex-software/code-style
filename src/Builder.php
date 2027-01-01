@@ -35,7 +35,7 @@ class Builder
     private ?string $cacheFile = './runtime/php-cs-fixer.cache';
 
     private bool $allowRisky = true;
-    private RulesInterface $rules;
+    private readonly RulesInterface $rules;
 
     private function __construct(
         RulesInterface $rules,
