@@ -65,7 +65,7 @@ name: Check Code Style
 
 jobs:
   cs-check:
-    uses: modex/gh-actions/.github/workflows/cs.yml@master
+    uses: modex-software/gh-actions/.github/workflows/cs.yml@master
 ```
 
 If you want GitHub Actions to automatically fix the found errors, add the following step:
@@ -82,5 +82,5 @@ jobs:
   cs-fix:
     permissions:
       contents: write
-    uses: modex/gh-actions/.github/workflows/cs-fix.yml@master
+    uses: modex-software/gh-actions/.github/workflows/cs-fix.yml@master
 ```

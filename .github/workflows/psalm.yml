@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   psalm:
-    uses: modex/gh-actions/.github/workflows/psalm.yml@master
+    uses: modex-software/gh-actions/.github/workflows/psalm.yml@master
     with:
       os: >-
         ['ubuntu-latest']

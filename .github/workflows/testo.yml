@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   testo:
-    uses: modex/gh-actions/.github/workflows/testo.yml@master
+    uses: modex-software/gh-actions/.github/workflows/testo.yml@master
     with:
       os: >-
         ['ubuntu-latest']
