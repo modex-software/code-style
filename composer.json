@@ -19,7 +19,8 @@
         "llm/skills": "^1.23",
         "roxblnfk/unpoly": "^1.8",
         "testo/bridge-infection": "^0.1.9",
-        "testo/testo": "^0.10.55"
+        "testo/testo": "^0.10.55",
+        "rector/rector": "^2.3"
     },
     "autoload": {
         "psr-4": {
@@ -49,6 +50,8 @@
         "psalm": "psalm -c vendor-bin/psalm/psalm.xml",
         "psalm:baseline": "psalm -c vendor-bin/psalm/psalm.xml --set-baseline=vendor-bin/psalm/psalm-baseline.xml",
         "psalm:ci": "psalm -c vendor-bin/psalm/psalm.xml --output-format=github --shepherd --show-info=false --stats --threads=4",
+        "rector": "rector process --clear-cache",
+        "rector:dry": "rector process --clear-cache --dry-run",
         "test": "testo",
         "test:unit": "testo --suite=Unit",
         "test:acceptance": "testo --suite=Acceptance"
