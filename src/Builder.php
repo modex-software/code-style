@@ -125,13 +125,13 @@ class Builder
                     if ($file->isFile() && in_array($file->getRealPath(), $this->excludeFiles, true)) {
                         return false;
                     }
-    
+
                     // Directories excluded by the user
                     $initDir = $file->isDir() ? $file->getRealPath() : dirname($file->getRealPath());
                     if ($lastDir->dir === $initDir) {
                         return $lastDir->white;
                     }
-    
+
                     $dir = $initDir;
                     while (!in_array($dir, $this->includeDirs, true)) {
                         if (in_array($dir, $this->excludeDirs, true)) {
@@ -139,16 +139,16 @@ class Builder
                             $lastDir->white = false;
                             return false;
                         }
-    
+
                         $parent = dirname($dir);
                         // The filesystem root: a symlink led outside every included directory
                         if ($parent === $dir) {
                             break;
                         }
-    
+
                         $dir = $parent;
                     }
-    
+
                     $lastDir->dir = $initDir;
                     return $lastDir->white = true;
                 },
