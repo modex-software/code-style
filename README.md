@@ -14,7 +14,7 @@ composer require --dev modex/code-style
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/modex/code-style.svg?style=flat-square&logo=packagist)](https://packagist.org/packages/modex/code-style)
 [![License](https://img.shields.io/packagist/l/modex/code-style.svg?style=flat-square)](LICENSE.md)
 [![Total Downloads](https://img.shields.io/packagist/dt/modex/code-style.svg?style=flat-square)](https://packagist.org/packages/modex/code-style)
-[![Mutation testing badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fmodex%2Fcode-style%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/modex/code-style/master)
+[![Mutation testing badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fmodex-software%2Fcode-style%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/modex-software/code-style/master)
 
 Create a configuration file `.php-cs-fixer.dist.php` in the root of your project:
 
