@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2](https://github.com/modex-software/code-style/compare/v0.1.1...v0.1.2) (2027-01-02)
+
+
+### Documentation
+
+* update license badge ([fc20611](https://github.com/modex-software/code-style/commit/fc2061100b48cb2113fdb5a0106ec03e83033fb5))
+* update mutation testing badge in README ([e88558b](https://github.com/modex-software/code-style/commit/e88558b982a73c633d286373cef252f1f90327d5))
+
 ## [0.1.1](https://github.com/modex-software/code-style/compare/v0.1.0...v0.1.1) (2027-01-01)
 
 
